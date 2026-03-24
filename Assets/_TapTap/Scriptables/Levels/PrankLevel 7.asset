@@ -1,0 +1,419 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a9bf14d2a0eb54281b204829f9f331, type: 3}
+  m_Name: PrankLevel 7
+  m_EditorClassIdentifier: 
+  levelTitle: "It\u2019s time to fly"
+  levelObjective: Try to push all the zombies out of the helicopter.
+  finishDelay: 1
+  environmentPrefab: {fileID: 8122717754748064723, guid: 3dd5554f70b58794db36c1c4901898c6, type: 3}
+  characterPrefab: {fileID: 0}
+  characterSpawn: {x: 0.76, y: -3.03, z: 0}
+  camMinOrtho: 3
+  camMaxOrtho: 20
+  camPadding: 0.5
+  backgroundBindingId: background
+  steps:
+  - bindingId: arm
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: arm1
+      slotName: arm1
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: arm
+      slotName: arm
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: zom4
+      slotName: zom4
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: Have a good day!
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the stone held by the girl.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: wrench
+    useTapGallery: 1
+    galleryKey: Level_007_wrench
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: wrench
+      slotName: wrench
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: arm1
+      slotName: arm1
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: arm2
+      slotName: arm2
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 00000000
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the wrench
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: arm2
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: zom3
+      slotName: zom3
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: Go to your factory!
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: Tap the wrench on the hand
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  - bindingId: bat
+    useTapGallery: 1
+    galleryKey: Level_007_bat
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: bat
+      slotName: bat
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: arm2
+      slotName: arm2
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: arm3
+      slotName: arm3
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 02000000
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the bat
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: arm3
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: zom2
+      slotName: zom2
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: arm3
+      slotName: arm3
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: arm1
+      slotName: arm1
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: Tasty? Sir?
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the bat on the hand
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: boy
+    useTapGallery: 1
+    galleryKey: Level_007_boy
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: boy
+      slotName: boy
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: boy2
+      slotName: boy2
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 04000000
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the man
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: boy2
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: zom1
+      slotName: zom1
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 05000000
+    dialogBefore: 
+    dialogAfter: How do you feel about this new toy?
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the man
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  finishAnimTrigger: ExitRoom
+  bgm: {fileID: 8300000, guid: 6eefba80eacd2be45b1e0b8b779508c0, type: 3}
+  preferItemOverGold: 1
+  defaultHintItemId: hint_ticket
+  defaultHintItemCost: 1
+  defaultHintGoldCost: 50
+  introDialog: 
+  outroDialog: 
+  defaultSpeakerBindingId: 

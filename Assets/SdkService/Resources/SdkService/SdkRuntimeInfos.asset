@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0de2bd7a7cab9c343a0d4be158cbf44a, type: 3}
+  m_Name: SdkRuntimeInfos
+  m_EditorClassIdentifier: 
+  defineScriptingSymbols: 1
+  Sdks:
+    Sdks:
+    - ID: 1
+      Name: '[Tracking] Adjust'
+      IsInstalled: 0
+      InstalledVersion: 
+      AssetPath: Adjust
+      DependencyDirectories: []
+      DependencyFiles: []
+    - ID: 2
+      Name: '[Tracking] Firebase'
+      IsInstalled: 0
+      InstalledVersion: 
+      AssetPath: Firebase
+      DependencyDirectories:
+      - Editor Default Resources
+      - Plugins/iOS/Firebase
+      - Plugins/tvOS/Firebase
+      DependencyFiles: []
+    - ID: 3
+      Name: '[Tracking] AppsFlyer'
+      IsInstalled: 0
+      InstalledVersion: 
+      AssetPath: AppflyersSDK
+      DependencyDirectories: []
+      DependencyFiles: []
+    - ID: 4
+      Name: '[Mediation] Applovin MAX'
+      IsInstalled: 0
+      InstalledVersion: 
+      AssetPath: MaxSdk
+      DependencyDirectories: []
+      DependencyFiles: []
+    - ID: 5
+      Name: '[Mediation] IronSource'
+      IsInstalled: 0
+      InstalledVersion: 
+      AssetPath: IronSource
+      DependencyDirectories:
+      - IronSourceAdQuality
+      DependencyFiles: []
+    - ID: 6
+      Name: '[Authentication] Facebook'
+      IsInstalled: 1
+      InstalledVersion: 16.0.1
+      AssetPath: FacebookSDK
+      DependencyDirectories: []
+      DependencyFiles:
+      - Editor/DisableBitcode.cs
+      - StreamingAssets/meta-logo.png
+      - StreamingAssets/meta.mp4
+    - ID: 7
+      Name: '[Authentication] Google'
+      IsInstalled: 1
+      InstalledVersion: 1.0.4
+      AssetPath: GoogleSignIn
+      DependencyDirectories:
+      - Plugins/iOS/GoogleSignIn
+      DependencyFiles: []
+    - ID: 8
+      Name: '[Authentication] Apple Center'
+      IsInstalled: 0
+      InstalledVersion: 
+      AssetPath: AppleCenter
+      DependencyDirectories: []
+      DependencyFiles: []

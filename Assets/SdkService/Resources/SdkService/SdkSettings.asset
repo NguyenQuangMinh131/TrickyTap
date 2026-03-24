@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b433522d5a3c3548a91ff903626c022, type: 3}
+  m_Name: SdkSettings
+  m_EditorClassIdentifier: 
+  EnableSDKLog: 0
+  AdjustSetting:
+    AppToken: 
+    Enviroment: 0
+  AppsflyerSetting:
+    DevKey: 
+    AppId: 
+  ApplovinMaxSetting:
+    ApplovinSDKKey: 
+    BannerAdId: 
+    InterstitialAdId: 
+    RewardAdId: 
+    OpenAppAdId: 
+    BannerPos: 0
+  IronSourceSetting:
+    AppKey: 
+    SetConsent: 0
+  FacebookSetting:
+    FacebookAppName: Login Test
+    FacebookAppId: 1180785552900364
+    ClientToken: da4900fe7d017bd5d22e245a9d765065
+  GoogleSetting:
+    ClientID: 319595632070-cpf1aaq1cdebv7rfe5kt13ubrocaajsr.apps.googleusercontent.com

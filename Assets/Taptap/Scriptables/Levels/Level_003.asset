@@ -1,0 +1,1308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 747748c9d7a5aa14ab8b75bcac393cbc, type: 3}
+  m_Name: Level_003
+  m_EditorClassIdentifier: 
+  rows: 20
+  cols: 40
+  cellSize: 1
+  background: {fileID: 21300000, guid: c8fc2413eb678244cbde8b0b69109259, type: 3}
+  tileSprite: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  arrowSprite: {fileID: 21300000, guid: c3c00db0264ce8e429fd3904108cd1ce, type: 3}
+  tiles:
+  - r: 0
+    c: 13
+    dir: 0
+  - r: 0
+    c: 25
+    dir: 0
+  - r: 1
+    c: 12
+    dir: 0
+  - r: 1
+    c: 13
+    dir: 0
+  - r: 1
+    c: 14
+    dir: 2
+  - r: 1
+    c: 15
+    dir: 2
+  - r: 1
+    c: 16
+    dir: 2
+  - r: 1
+    c: 17
+    dir: 1
+  - r: 1
+    c: 24
+    dir: 0
+  - r: 1
+    c: 25
+    dir: 0
+  - r: 1
+    c: 26
+    dir: 2
+  - r: 1
+    c: 27
+    dir: 1
+  - r: 2
+    c: 11
+    dir: 0
+  - r: 2
+    c: 12
+    dir: 0
+  - r: 2
+    c: 13
+    dir: 0
+  - r: 2
+    c: 14
+    dir: 2
+  - r: 2
+    c: 15
+    dir: 2
+  - r: 2
+    c: 16
+    dir: 2
+  - r: 2
+    c: 17
+    dir: 2
+  - r: 2
+    c: 18
+    dir: 2
+  - r: 2
+    c: 19
+    dir: 2
+  - r: 2
+    c: 20
+    dir: 1
+  - r: 2
+    c: 22
+    dir: 0
+  - r: 2
+    c: 23
+    dir: 2
+  - r: 2
+    c: 24
+    dir: 2
+  - r: 2
+    c: 25
+    dir: 1
+  - r: 2
+    c: 26
+    dir: 1
+  - r: 2
+    c: 27
+    dir: 1
+  - r: 3
+    c: 11
+    dir: 0
+  - r: 3
+    c: 12
+    dir: 0
+  - r: 3
+    c: 13
+    dir: 0
+  - r: 3
+    c: 14
+    dir: 2
+  - r: 3
+    c: 15
+    dir: 2
+  - r: 3
+    c: 16
+    dir: 2
+  - r: 3
+    c: 17
+    dir: 2
+  - r: 3
+    c: 18
+    dir: 2
+  - r: 3
+    c: 19
+    dir: 2
+  - r: 3
+    c: 20
+    dir: 2
+  - r: 3
+    c: 21
+    dir: 2
+  - r: 3
+    c: 22
+    dir: 2
+  - r: 3
+    c: 23
+    dir: 2
+  - r: 3
+    c: 24
+    dir: 2
+  - r: 3
+    c: 25
+    dir: 1
+  - r: 3
+    c: 26
+    dir: 1
+  - r: 3
+    c: 27
+    dir: 1
+  - r: 4
+    c: 10
+    dir: 0
+  - r: 4
+    c: 11
+    dir: 0
+  - r: 4
+    c: 12
+    dir: 0
+  - r: 4
+    c: 13
+    dir: 0
+  - r: 4
+    c: 14
+    dir: 2
+  - r: 4
+    c: 15
+    dir: 2
+  - r: 4
+    c: 16
+    dir: 2
+  - r: 4
+    c: 17
+    dir: 2
+  - r: 4
+    c: 18
+    dir: 2
+  - r: 4
+    c: 19
+    dir: 2
+  - r: 4
+    c: 20
+    dir: 2
+  - r: 4
+    c: 21
+    dir: 2
+  - r: 4
+    c: 22
+    dir: 2
+  - r: 4
+    c: 23
+    dir: 2
+  - r: 4
+    c: 24
+    dir: 1
+  - r: 4
+    c: 25
+    dir: 1
+  - r: 4
+    c: 26
+    dir: 1
+  - r: 4
+    c: 27
+    dir: 1
+  - r: 5
+    c: 10
+    dir: 0
+  - r: 5
+    c: 11
+    dir: 0
+  - r: 5
+    c: 12
+    dir: 0
+  - r: 5
+    c: 13
+    dir: 0
+  - r: 5
+    c: 14
+    dir: 0
+  - r: 5
+    c: 15
+    dir: 2
+  - r: 5
+    c: 16
+    dir: 2
+  - r: 5
+    c: 17
+    dir: 2
+  - r: 5
+    c: 18
+    dir: 2
+  - r: 5
+    c: 19
+    dir: 2
+  - r: 5
+    c: 20
+    dir: 2
+  - r: 5
+    c: 21
+    dir: 2
+  - r: 5
+    c: 22
+    dir: 2
+  - r: 5
+    c: 23
+    dir: 2
+  - r: 5
+    c: 24
+    dir: 1
+  - r: 5
+    c: 25
+    dir: 1
+  - r: 5
+    c: 26
+    dir: 1
+  - r: 5
+    c: 27
+    dir: 1
+  - r: 6
+    c: 10
+    dir: 0
+  - r: 6
+    c: 11
+    dir: 0
+  - r: 6
+    c: 12
+    dir: 0
+  - r: 6
+    c: 13
+    dir: 0
+  - r: 6
+    c: 14
+    dir: 0
+  - r: 6
+    c: 15
+    dir: 0
+  - r: 6
+    c: 16
+    dir: 2
+  - r: 6
+    c: 17
+    dir: 2
+  - r: 6
+    c: 18
+    dir: 2
+  - r: 6
+    c: 19
+    dir: 2
+  - r: 6
+    c: 20
+    dir: 2
+  - r: 6
+    c: 21
+    dir: 2
+  - r: 6
+    c: 22
+    dir: 2
+  - r: 6
+    c: 23
+    dir: 2
+  - r: 6
+    c: 24
+    dir: 1
+  - r: 6
+    c: 25
+    dir: 1
+  - r: 6
+    c: 26
+    dir: 1
+  - r: 6
+    c: 27
+    dir: 1
+  - r: 6
+    c: 28
+    dir: 1
+  - r: 7
+    c: 10
+    dir: 0
+  - r: 7
+    c: 11
+    dir: 0
+  - r: 7
+    c: 12
+    dir: 0
+  - r: 7
+    c: 13
+    dir: 0
+  - r: 7
+    c: 14
+    dir: 0
+  - r: 7
+    c: 15
+    dir: 0
+  - r: 7
+    c: 16
+    dir: 0
+  - r: 7
+    c: 17
+    dir: 2
+  - r: 7
+    c: 18
+    dir: 2
+  - r: 7
+    c: 19
+    dir: 2
+  - r: 7
+    c: 20
+    dir: 2
+  - r: 7
+    c: 21
+    dir: 2
+  - r: 7
+    c: 22
+    dir: 2
+  - r: 7
+    c: 23
+    dir: 1
+  - r: 7
+    c: 24
+    dir: 1
+  - r: 7
+    c: 25
+    dir: 1
+  - r: 7
+    c: 26
+    dir: 1
+  - r: 7
+    c: 27
+    dir: 1
+  - r: 7
+    c: 28
+    dir: 1
+  - r: 8
+    c: 9
+    dir: 0
+  - r: 8
+    c: 10
+    dir: 0
+  - r: 8
+    c: 11
+    dir: 0
+  - r: 8
+    c: 12
+    dir: 0
+  - r: 8
+    c: 13
+    dir: 0
+  - r: 8
+    c: 14
+    dir: 0
+  - r: 8
+    c: 15
+    dir: 0
+  - r: 8
+    c: 16
+    dir: 0
+  - r: 8
+    c: 17
+    dir: 2
+  - r: 8
+    c: 18
+    dir: 2
+  - r: 8
+    c: 19
+    dir: 2
+  - r: 8
+    c: 20
+    dir: 2
+  - r: 8
+    c: 21
+    dir: 2
+  - r: 8
+    c: 22
+    dir: 2
+  - r: 8
+    c: 23
+    dir: 1
+  - r: 8
+    c: 24
+    dir: 1
+  - r: 8
+    c: 25
+    dir: 1
+  - r: 8
+    c: 26
+    dir: 1
+  - r: 8
+    c: 27
+    dir: 1
+  - r: 8
+    c: 28
+    dir: 1
+  - r: 8
+    c: 29
+    dir: 1
+  - r: 9
+    c: 9
+    dir: 0
+  - r: 9
+    c: 10
+    dir: 0
+  - r: 9
+    c: 11
+    dir: 0
+  - r: 9
+    c: 12
+    dir: 0
+  - r: 9
+    c: 13
+    dir: 0
+  - r: 9
+    c: 14
+    dir: 0
+  - r: 9
+    c: 15
+    dir: 0
+  - r: 9
+    c: 16
+    dir: 0
+  - r: 9
+    c: 17
+    dir: 0
+  - r: 9
+    c: 18
+    dir: 2
+  - r: 9
+    c: 19
+    dir: 2
+  - r: 9
+    c: 20
+    dir: 2
+  - r: 9
+    c: 21
+    dir: 2
+  - r: 9
+    c: 22
+    dir: 1
+  - r: 9
+    c: 23
+    dir: 1
+  - r: 9
+    c: 24
+    dir: 1
+  - r: 9
+    c: 25
+    dir: 1
+  - r: 9
+    c: 26
+    dir: 1
+  - r: 9
+    c: 27
+    dir: 1
+  - r: 9
+    c: 28
+    dir: 1
+  - r: 9
+    c: 29
+    dir: 1
+  - r: 10
+    c: 9
+    dir: 0
+  - r: 10
+    c: 10
+    dir: 0
+  - r: 10
+    c: 11
+    dir: 0
+  - r: 10
+    c: 12
+    dir: 0
+  - r: 10
+    c: 13
+    dir: 0
+  - r: 10
+    c: 14
+    dir: 0
+  - r: 10
+    c: 15
+    dir: 0
+  - r: 10
+    c: 16
+    dir: 0
+  - r: 10
+    c: 17
+    dir: 0
+  - r: 10
+    c: 18
+    dir: 2
+  - r: 10
+    c: 19
+    dir: 3
+  - r: 10
+    c: 20
+    dir: 3
+  - r: 10
+    c: 21
+    dir: 2
+  - r: 10
+    c: 22
+    dir: 1
+  - r: 10
+    c: 23
+    dir: 1
+  - r: 10
+    c: 24
+    dir: 1
+  - r: 10
+    c: 25
+    dir: 1
+  - r: 10
+    c: 26
+    dir: 1
+  - r: 10
+    c: 27
+    dir: 1
+  - r: 10
+    c: 28
+    dir: 1
+  - r: 10
+    c: 29
+    dir: 1
+  - r: 11
+    c: 9
+    dir: 0
+  - r: 11
+    c: 10
+    dir: 0
+  - r: 11
+    c: 11
+    dir: 0
+  - r: 11
+    c: 12
+    dir: 0
+  - r: 11
+    c: 13
+    dir: 0
+  - r: 11
+    c: 14
+    dir: 0
+  - r: 11
+    c: 15
+    dir: 0
+  - r: 11
+    c: 16
+    dir: 0
+  - r: 11
+    c: 17
+    dir: 3
+  - r: 11
+    c: 18
+    dir: 3
+  - r: 11
+    c: 19
+    dir: 3
+  - r: 11
+    c: 20
+    dir: 3
+  - r: 11
+    c: 21
+    dir: 3
+  - r: 11
+    c: 22
+    dir: 3
+  - r: 11
+    c: 23
+    dir: 1
+  - r: 11
+    c: 24
+    dir: 1
+  - r: 11
+    c: 25
+    dir: 1
+  - r: 11
+    c: 26
+    dir: 1
+  - r: 11
+    c: 27
+    dir: 1
+  - r: 11
+    c: 28
+    dir: 1
+  - r: 11
+    c: 29
+    dir: 1
+  - r: 12
+    c: 7
+    dir: 0
+  - r: 12
+    c: 8
+    dir: 2
+  - r: 12
+    c: 9
+    dir: 0
+  - r: 12
+    c: 10
+    dir: 0
+  - r: 12
+    c: 11
+    dir: 0
+  - r: 12
+    c: 12
+    dir: 0
+  - r: 12
+    c: 13
+    dir: 0
+  - r: 12
+    c: 14
+    dir: 3
+  - r: 12
+    c: 15
+    dir: 3
+  - r: 12
+    c: 16
+    dir: 3
+  - r: 12
+    c: 17
+    dir: 3
+  - r: 12
+    c: 18
+    dir: 3
+  - r: 12
+    c: 19
+    dir: 3
+  - r: 12
+    c: 20
+    dir: 3
+  - r: 12
+    c: 21
+    dir: 3
+  - r: 12
+    c: 22
+    dir: 3
+  - r: 12
+    c: 23
+    dir: 3
+  - r: 12
+    c: 24
+    dir: 3
+  - r: 12
+    c: 25
+    dir: 3
+  - r: 12
+    c: 26
+    dir: 1
+  - r: 12
+    c: 27
+    dir: 1
+  - r: 12
+    c: 28
+    dir: 1
+  - r: 12
+    c: 29
+    dir: 1
+  - r: 12
+    c: 30
+    dir: 2
+  - r: 12
+    c: 31
+    dir: 1
+  - r: 13
+    c: 3
+    dir: 0
+  - r: 13
+    c: 4
+    dir: 2
+  - r: 13
+    c: 5
+    dir: 2
+  - r: 13
+    c: 6
+    dir: 2
+  - r: 13
+    c: 7
+    dir: 2
+  - r: 13
+    c: 8
+    dir: 2
+  - r: 13
+    c: 9
+    dir: 2
+  - r: 13
+    c: 10
+    dir: 3
+  - r: 13
+    c: 11
+    dir: 3
+  - r: 13
+    c: 12
+    dir: 3
+  - r: 13
+    c: 13
+    dir: 3
+  - r: 13
+    c: 14
+    dir: 3
+  - r: 13
+    c: 15
+    dir: 3
+  - r: 13
+    c: 16
+    dir: 3
+  - r: 13
+    c: 17
+    dir: 3
+  - r: 13
+    c: 18
+    dir: 3
+  - r: 13
+    c: 19
+    dir: 3
+  - r: 13
+    c: 20
+    dir: 3
+  - r: 13
+    c: 21
+    dir: 3
+  - r: 13
+    c: 22
+    dir: 3
+  - r: 13
+    c: 23
+    dir: 3
+  - r: 13
+    c: 24
+    dir: 3
+  - r: 13
+    c: 25
+    dir: 3
+  - r: 13
+    c: 26
+    dir: 3
+  - r: 13
+    c: 27
+    dir: 3
+  - r: 13
+    c: 28
+    dir: 3
+  - r: 13
+    c: 29
+    dir: 3
+  - r: 13
+    c: 30
+    dir: 2
+  - r: 13
+    c: 31
+    dir: 2
+  - r: 13
+    c: 32
+    dir: 2
+  - r: 13
+    c: 33
+    dir: 2
+  - r: 13
+    c: 34
+    dir: 2
+  - r: 13
+    c: 35
+    dir: 2
+  - r: 13
+    c: 36
+    dir: 2
+  - r: 13
+    c: 37
+    dir: 2
+  - r: 13
+    c: 38
+    dir: 2
+  - r: 13
+    c: 39
+    dir: 1
+  - r: 14
+    c: 1
+    dir: 0
+  - r: 14
+    c: 2
+    dir: 2
+  - r: 14
+    c: 3
+    dir: 2
+  - r: 14
+    c: 4
+    dir: 2
+  - r: 14
+    c: 5
+    dir: 2
+  - r: 14
+    c: 6
+    dir: 2
+  - r: 14
+    c: 7
+    dir: 2
+  - r: 14
+    c: 8
+    dir: 2
+  - r: 14
+    c: 9
+    dir: 3
+  - r: 14
+    c: 10
+    dir: 3
+  - r: 14
+    c: 11
+    dir: 3
+  - r: 14
+    c: 12
+    dir: 3
+  - r: 14
+    c: 13
+    dir: 3
+  - r: 14
+    c: 14
+    dir: 3
+  - r: 14
+    c: 15
+    dir: 3
+  - r: 14
+    c: 16
+    dir: 3
+  - r: 14
+    c: 17
+    dir: 3
+  - r: 14
+    c: 18
+    dir: 3
+  - r: 14
+    c: 19
+    dir: 3
+  - r: 14
+    c: 20
+    dir: 3
+  - r: 14
+    c: 21
+    dir: 3
+  - r: 14
+    c: 22
+    dir: 3
+  - r: 14
+    c: 23
+    dir: 3
+  - r: 14
+    c: 24
+    dir: 3
+  - r: 14
+    c: 25
+    dir: 3
+  - r: 14
+    c: 26
+    dir: 3
+  - r: 14
+    c: 27
+    dir: 3
+  - r: 14
+    c: 28
+    dir: 3
+  - r: 14
+    c: 29
+    dir: 3
+  - r: 14
+    c: 30
+    dir: 2
+  - r: 14
+    c: 31
+    dir: 2
+  - r: 14
+    c: 32
+    dir: 2
+  - r: 14
+    c: 33
+    dir: 2
+  - r: 14
+    c: 34
+    dir: 2
+  - r: 14
+    c: 35
+    dir: 2
+  - r: 14
+    c: 36
+    dir: 2
+  - r: 14
+    c: 37
+    dir: 1
+  - r: 14
+    c: 38
+    dir: 1
+  - r: 15
+    c: 0
+    dir: 0
+  - r: 15
+    c: 1
+    dir: 0
+  - r: 15
+    c: 2
+    dir: 2
+  - r: 15
+    c: 3
+    dir: 2
+  - r: 15
+    c: 4
+    dir: 2
+  - r: 15
+    c: 5
+    dir: 2
+  - r: 15
+    c: 6
+    dir: 2
+  - r: 15
+    c: 7
+    dir: 2
+  - r: 15
+    c: 8
+    dir: 2
+  - r: 15
+    c: 9
+    dir: 3
+  - r: 15
+    c: 10
+    dir: 3
+  - r: 15
+    c: 11
+    dir: 3
+  - r: 15
+    c: 12
+    dir: 3
+  - r: 15
+    c: 13
+    dir: 3
+  - r: 15
+    c: 14
+    dir: 3
+  - r: 15
+    c: 15
+    dir: 3
+  - r: 15
+    c: 16
+    dir: 3
+  - r: 15
+    c: 17
+    dir: 3
+  - r: 15
+    c: 18
+    dir: 3
+  - r: 15
+    c: 19
+    dir: 3
+  - r: 15
+    c: 20
+    dir: 3
+  - r: 15
+    c: 21
+    dir: 3
+  - r: 15
+    c: 22
+    dir: 3
+  - r: 15
+    c: 23
+    dir: 3
+  - r: 15
+    c: 24
+    dir: 3
+  - r: 15
+    c: 25
+    dir: 3
+  - r: 15
+    c: 26
+    dir: 3
+  - r: 15
+    c: 27
+    dir: 3
+  - r: 15
+    c: 28
+    dir: 3
+  - r: 15
+    c: 29
+    dir: 3
+  - r: 15
+    c: 30
+    dir: 3
+  - r: 15
+    c: 31
+    dir: 3
+  - r: 15
+    c: 32
+    dir: 2
+  - r: 15
+    c: 33
+    dir: 2
+  - r: 15
+    c: 34
+    dir: 3
+  - r: 15
+    c: 35
+    dir: 3
+  - r: 15
+    c: 36
+    dir: 1
+  - r: 15
+    c: 37
+    dir: 1
+  - r: 16
+    c: 0
+    dir: 0
+  - r: 16
+    c: 1
+    dir: 0
+  - r: 16
+    c: 2
+    dir: 0
+  - r: 16
+    c: 3
+    dir: 3
+  - r: 16
+    c: 4
+    dir: 3
+  - r: 16
+    c: 5
+    dir: 2
+  - r: 16
+    c: 6
+    dir: 3
+  - r: 16
+    c: 7
+    dir: 3
+  - r: 16
+    c: 8
+    dir: 3
+  - r: 16
+    c: 9
+    dir: 3
+  - r: 16
+    c: 10
+    dir: 3
+  - r: 16
+    c: 11
+    dir: 3
+  - r: 16
+    c: 12
+    dir: 3
+  - r: 16
+    c: 13
+    dir: 3
+  - r: 16
+    c: 14
+    dir: 3
+  - r: 16
+    c: 15
+    dir: 3
+  - r: 16
+    c: 16
+    dir: 3
+  - r: 16
+    c: 17
+    dir: 3
+  - r: 16
+    c: 18
+    dir: 3
+  - r: 16
+    c: 19
+    dir: 3
+  - r: 16
+    c: 20
+    dir: 3
+  - r: 16
+    c: 21
+    dir: 3
+  - r: 16
+    c: 22
+    dir: 3
+  - r: 16
+    c: 23
+    dir: 3
+  - r: 16
+    c: 24
+    dir: 3
+  - r: 16
+    c: 25
+    dir: 3
+  - r: 16
+    c: 26
+    dir: 3
+  - r: 16
+    c: 27
+    dir: 3
+  - r: 16
+    c: 28
+    dir: 3
+  - r: 16
+    c: 29
+    dir: 3
+  - r: 16
+    c: 30
+    dir: 3
+  - r: 16
+    c: 31
+    dir: 3
+  - r: 16
+    c: 32
+    dir: 3
+  - r: 16
+    c: 33
+    dir: 3
+  - r: 16
+    c: 34
+    dir: 3
+  - r: 16
+    c: 35
+    dir: 3
+  - r: 16
+    c: 36
+    dir: 1
+  - r: 17
+    c: 1
+    dir: 0
+  - r: 17
+    c: 2
+    dir: 0
+  - r: 17
+    c: 3
+    dir: 3
+  - r: 17
+    c: 4
+    dir: 3
+  - r: 17
+    c: 5
+    dir: 3
+  - r: 17
+    c: 6
+    dir: 3
+  - r: 17
+    c: 7
+    dir: 3
+  - r: 17
+    c: 8
+    dir: 3
+  - r: 17
+    c: 9
+    dir: 3
+  - r: 17
+    c: 10
+    dir: 3
+  - r: 17
+    c: 11
+    dir: 3
+  - r: 17
+    c: 12
+    dir: 3
+  - r: 17
+    c: 13
+    dir: 3
+  - r: 17
+    c: 14
+    dir: 3
+  - r: 17
+    c: 15
+    dir: 3
+  - r: 17
+    c: 16
+    dir: 3
+  - r: 17
+    c: 17
+    dir: 3
+  - r: 17
+    c: 18
+    dir: 3
+  - r: 17
+    c: 19
+    dir: 3
+  - r: 17
+    c: 20
+    dir: 3
+  - r: 17
+    c: 21
+    dir: 3
+  - r: 17
+    c: 22
+    dir: 3
+  - r: 17
+    c: 23
+    dir: 3
+  - r: 17
+    c: 24
+    dir: 3
+  - r: 17
+    c: 25
+    dir: 3
+  - r: 17
+    c: 26
+    dir: 3
+  - r: 17
+    c: 27
+    dir: 3
+  - r: 17
+    c: 28
+    dir: 3
+  - r: 17
+    c: 29
+    dir: 3
+  - r: 17
+    c: 30
+    dir: 3
+  - r: 17
+    c: 31
+    dir: 3
+  - r: 17
+    c: 32
+    dir: 3
+  - r: 17
+    c: 33
+    dir: 1
+  - r: 18
+    c: 2
+    dir: 0
+  - r: 18
+    c: 3
+    dir: 3
+  - r: 18
+    c: 4
+    dir: 3
+  - r: 18
+    c: 5
+    dir: 3
+  - r: 18
+    c: 6
+    dir: 3
+  - r: 18
+    c: 7
+    dir: 3
+  - r: 18
+    c: 8
+    dir: 3
+  - r: 18
+    c: 9
+    dir: 3
+  - r: 18
+    c: 10
+    dir: 3
+  - r: 18
+    c: 11
+    dir: 3
+  - r: 18
+    c: 12
+    dir: 3
+  - r: 18
+    c: 13
+    dir: 3
+  - r: 18
+    c: 14
+    dir: 3
+  - r: 18
+    c: 15
+    dir: 3
+  - r: 18
+    c: 16
+    dir: 3
+  - r: 18
+    c: 17
+    dir: 3
+  - r: 18
+    c: 18
+    dir: 1
+  - r: 19
+    c: 5
+    dir: 0

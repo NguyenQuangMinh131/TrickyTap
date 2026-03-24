@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "604688080832",
+    "project_id": "tricky-tap",
+    "storage_bucket": "tricky-tap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604688080832:android:6bdeb4ae4c72faca7e3225",
+        "android_client_info": {
+          "package_name": "com.VGL.TrickyTap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrBZOMI-IGesyPW9-GjhseppBMNgQi8wk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

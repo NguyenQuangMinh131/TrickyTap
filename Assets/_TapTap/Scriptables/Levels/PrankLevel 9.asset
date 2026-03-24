@@ -1,0 +1,224 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a9bf14d2a0eb54281b204829f9f331, type: 3}
+  m_Name: PrankLevel 9
+  m_EditorClassIdentifier: 
+  levelTitle: Lose weight
+  levelObjective: Help the man lose weight
+  finishDelay: 1
+  environmentPrefab: {fileID: 8122717754748064723, guid: 60392d1a4ce42354fba93a717be7e4e9, type: 3}
+  characterPrefab: {fileID: 1656631531318605901, guid: 799339d14653fa84fbdce1f1bc78337d, type: 3}
+  characterSpawn: {x: 0.6, y: -16.9, z: 0}
+  camMinOrtho: 3
+  camMaxOrtho: 20
+  camPadding: 0.5
+  backgroundBindingId: background
+  steps:
+  - bindingId: water
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: water
+      slotName: water
+      op: 0
+      sprite: {fileID: 21300000, guid: 93a563a588116f64495c17f0854bf5d1, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: char_body
+      slotName: body
+      op: 0
+      sprite: {fileID: 21300000, guid: 2435e80f0390b6848977ed2e669f017f, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: 
+    showHintOnce: 0
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  - bindingId: window
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: window
+      slotName: window
+      op: 0
+      sprite: {fileID: 21300000, guid: 01dd54825eb11cd4a8eca9dd51d66493, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: shop
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: bar
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: 
+    showHintOnce: 0
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  - bindingId: egg
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: egg
+      slotName: egg
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: 
+    showHintOnce: 0
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  - bindingId: chicken
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: chicken
+      slotName: chicken
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: 
+    showHintOnce: 0
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  finishAnimTrigger: ExitRoom
+  bgm: {fileID: 8300000, guid: 6eefba80eacd2be45b1e0b8b779508c0, type: 3}
+  preferItemOverGold: 1
+  defaultHintItemId: hint_ticket
+  defaultHintItemCost: 1
+  defaultHintGoldCost: 50
+  introDialog: 
+  outroDialog: 
+  defaultSpeakerBindingId: 

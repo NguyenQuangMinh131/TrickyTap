@@ -1,0 +1,579 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a9bf14d2a0eb54281b204829f9f331, type: 3}
+  m_Name: PrankLevel 2
+  m_EditorClassIdentifier: 
+  levelTitle: Breakfast
+  levelObjective: Make and eat breakfast
+  finishDelay: 1
+  environmentPrefab: {fileID: 8122717754748064723, guid: d57ab32ae445ee049916a08c9541baff, type: 3}
+  characterPrefab: {fileID: 1656631531318605901, guid: 06a878d8eed02da4da57abf5c126294c, type: 3}
+  characterSpawn: {x: 0.48, y: -0.49, z: 0}
+  camMinOrtho: 3
+  camMaxOrtho: 20
+  camPadding: 0.5
+  backgroundBindingId: background
+  steps:
+  - bindingId: fridge
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: fridge
+      slotName: fridgevisual
+      op: 0
+      sprite: {fileID: 21300000, guid: b36abd5cc09c66d4bb2596a69358ae4c, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: bread
+      slotName: breadvisual
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: meat
+      slotName: meatvisual
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: "Let\u2019s see what\u2019s inside the fridge"
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Take a look at what's in the fridge
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: bread
+    useTapGallery: 1
+    galleryKey: Level_002_hamberger
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: bread
+      slotName: breadvisual
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: breadup
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: breadlow
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: bread
+      targetPosition: {x: 2.37, y: -5.17, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: let's make a hamburger!
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the bun in the fridge.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: meat
+    useTapGallery: 1
+    galleryKey: Level_002_meat
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: meat
+      slotName: meatvisual
+      op: 0
+      sprite: {fileID: 21300000, guid: 01093c79a55e0c648b05d7e4f2773dd0, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: meat
+      targetPosition: {x: 2.38, y: -5.14, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the meat in the fridge.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: cheese
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: cheese
+      slotName: cheese
+      op: 0
+      sprite: {fileID: 21300000, guid: a5e06613249753947b04e539095400fe, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: cheese
+      targetPosition: {x: 2.489, y: -5.177, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the cheese slice on the mousetrap.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: kitchen
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: kitchen
+      slotName: kitchenvisual
+      op: 0
+      sprite: {fileID: 21300000, guid: a2eec292ebfe7844d833ef9d5c265d40, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: tomato
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: I need some kind of sauce to give the cake some flavor.
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the kitchen cabinet, then tap the sauce jar.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: window
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: window
+      slotName: windowvisual
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: milkman
+      slotName: milkman
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: windowopen
+      slotName: windowopenvisual
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: tree
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 1
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: Tap the window
+    showHintOnce: 0
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  - bindingId: tree
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: salad
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: breadup
+      targetPosition: {x: 2.393, y: -4.74, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: "Wait, can\u2019t make a burger without some greens"
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the plant to get the veggies.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: milkman
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: milk1
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: I need something to go with my hamburger instead of just eating
+      it.
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the milk bottle to collect it.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: tomato
+    useTapGallery: 1
+    galleryKey: Level_002_tomato
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: tomato
+      slotName: tomato
+      op: 0
+      sprite: {fileID: 21300000, guid: ec1250fd7e5b88843a41f356a8be293b, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: tomato
+      targetPosition: {x: 2.4, y: -4.96, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: 
+    showHintOnce: 0
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  - bindingId: hamberger_end
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: hamberger_end
+      slotName: hamberger_end
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 1
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 010000000200000003000000080000000700000006000000
+    dialogBefore: 
+    dialogAfter: This is one of the best dish I ever had.
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the burger
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: milk1
+    useTapGallery: 1
+    galleryKey: Level_002_milk
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: milk1
+      slotName: milk1
+      op: 0
+      sprite: {fileID: 21300000, guid: bffc3e2164689bd4d8f6ff35d39df232, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 09000000
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap the milk to finish.
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  finishAnimTrigger: ExitRoom
+  bgm: {fileID: 8300000, guid: 6eefba80eacd2be45b1e0b8b779508c0, type: 3}
+  preferItemOverGold: 1
+  defaultHintItemId: hint_ticket
+  defaultHintItemCost: 1
+  defaultHintGoldCost: 50
+  introDialog: 
+  outroDialog: 
+  defaultSpeakerBindingId: 

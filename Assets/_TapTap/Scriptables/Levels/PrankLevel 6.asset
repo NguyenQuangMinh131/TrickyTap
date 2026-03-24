@@ -1,0 +1,435 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a9bf14d2a0eb54281b204829f9f331, type: 3}
+  m_Name: PrankLevel 6
+  m_EditorClassIdentifier: 
+  levelTitle: Hotpot
+  levelObjective: Make and eat hotpot
+  finishDelay: 1
+  environmentPrefab: {fileID: 8122717754748064723, guid: fcf80fb6679577a4fbd38ab896040beb, type: 3}
+  characterPrefab: {fileID: 1656631531318605901, guid: c8eebf3b8a47a0943a3d571923bb6a13, type: 3}
+  characterSpawn: {x: 0.76, y: -3.03, z: 0}
+  camMinOrtho: 3
+  camMaxOrtho: 20
+  camPadding: 0.5
+  backgroundBindingId: background
+  steps:
+  - bindingId: cup
+    useTapGallery: 1
+    galleryKey: Level_006_cup
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: cup
+      slotName: cup
+      op: 0
+      sprite: {fileID: 21300000, guid: 8abe50eb70cd1c64e803bc3406581b01, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: cup
+      targetPosition: {x: 0.45, y: -6.62, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the glass of water next to the fish tank
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: fish
+    useTapGallery: 1
+    galleryKey: Level_006_fish
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: fish
+      slotName: fish
+      op: 0
+      sprite: {fileID: 21300000, guid: e9f917a8502d7844482add8b9d95af80, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: fish
+      targetPosition: {x: 0.95, y: -6.65, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the fish
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: seaweed
+    useTapGallery: 1
+    galleryKey: Level_006_seaweed
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: seaweed
+      slotName: seaweed
+      op: 0
+      sprite: {fileID: 21300000, guid: 1fda7cdafe461194abeb728fecc16f22, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: seaweed
+      targetPosition: {x: 0.04, y: -6.73, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the seaweed
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: door
+    useTapGallery: 1
+    galleryKey: Level_006_door
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: door
+      slotName: door
+      op: 0
+      sprite: {fileID: 21300000, guid: 000d1883259f506468e327d9465727c7, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: door
+      slotName: door
+      op: 3
+      sprite: {fileID: 21300000, guid: 000d1883259f506468e327d9465727c7, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 5
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: door
+      targetPosition: {x: 2.82, y: -6.29, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: 'Tap on the door '
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: orange
+    useTapGallery: 1
+    galleryKey: Level_006_orange
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: orange
+      slotName: orange
+      op: 0
+      sprite: {fileID: 21300000, guid: 7f9d421075b74524eb75a33cee80d5a4, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: orange
+      targetPosition: {x: -0.59, y: -6.66, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the orange in the picture hanging on the wall
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: cabin
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: cabin
+      slotName: cabin
+      op: 0
+      sprite: {fileID: 21300000, guid: 92ec9a1215eace44c849a485eca0e16b, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: cabin
+      slotName: cabin
+      op: 5
+      sprite: {fileID: 21300000, guid: 92ec9a1215eace44c849a485eca0e16b, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: scis
+      slotName: 
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: cabin
+      targetPosition: {x: -4.98, y: -5.14, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Open the cabin
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: scis
+    useTapGallery: 1
+    galleryKey: Level_006_scis
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: scis
+      slotName: scis
+      op: 0
+      sprite: {fileID: 21300000, guid: d3c4bce0f31e25147890e9e949280852, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: char_body
+      slotName: body
+      op: 0
+      sprite: {fileID: 21300000, guid: 982b5e630a1863d49a47e2d4c80758c8, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps:
+    - targetBindingId: scis
+      targetPosition: {x: 0.937, y: -6.745, z: 0}
+      duration: 0
+      delay: 0
+      use: 1
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the scissors in the bottom left corner of the screen
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: potcoli
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: char_body
+      slotName: body
+      op: 0
+      sprite: {fileID: 21300000, guid: bc0e18138d9a7f54a8b6e8d76aee937a, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: potcoli
+      slotName: 
+      op: 4
+      sprite: {fileID: 21300000, guid: bc0e18138d9a7f54a8b6e8d76aee937a, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 000000000100000002000000040000000500000006000000
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the pot
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  finishAnimTrigger: ExitRoom
+  bgm: {fileID: 8300000, guid: 6eefba80eacd2be45b1e0b8b779508c0, type: 3}
+  preferItemOverGold: 1
+  defaultHintItemId: hint_ticket
+  defaultHintItemCost: 1
+  defaultHintGoldCost: 50
+  introDialog: 
+  outroDialog: 
+  defaultSpeakerBindingId: 

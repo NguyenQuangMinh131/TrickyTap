@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b340139c9e4d054f904d8b452798652, type: 3}
+  m_Name: ES3Sub
+  m_EditorClassIdentifier: 
+  settings:
+    _location: 0
+    path: SaveFileSub.es3
+    encryptionType: 1
+    compressionType: 1
+    encryptionPassword: archergame2
+    directory: 0
+    format: 0
+    prettyPrint: 1
+    bufferSize: 2048
+    saveChildren: 1
+    postprocessRawCachedData: 0
+    typeChecking: 1
+    safeReflection: 1
+    memberReferenceMode: 0
+    referenceMode: 2
+    serializationDepthLimit: 64
+    assemblyNames:
+    - AllIn1SpriteShaderAssembly
+    - AllIn1VfxAssmebly
+    - AppsFlyer
+    - Assembly-CSharp
+    - Assembly-CSharp-firstpass
+    - Coffee.CFX_Demo_With_UIParticle
+    - Coffee.UIParticle
+    - Coffee.UIParticle.Demo
+    - ComponentNames
+    - DamageNumbersPro
+    - EazyEngineReflection
+    - Google.Play.Common
+    - Google.Play.Core
+    - MaxSdk.Scripts
+    - MoreMountains.Feedbacks
+    - MoreMountains.Feedbacks.Authorizations
+    - MoreMountains.Feedbacks.Cinemachine
+    - MoreMountains.Feedbacks.HDRP
+    - MoreMountains.Feedbacks.MMTools
+    - MoreMountains.Feedbacks.NiceVibrations
+    - MoreMountains.Feedbacks.PostProcessing
+    - MoreMountains.Feedbacks.TextMeshPro
+    - MoreMountains.Feedbacks.URP
+    - MoreMountains.Interface
+    - MoreMountains.Tools
+    - NewAssembly
+    - ootii
+    - ootii.Demos
+    - ScriptableObject-Architecture
+    - SimpleFileBrowser.Runtime
+    - SimpleInspectorAttributes
+    - SimpleScrollSnap
+    - spine-csharp
+    - spine-timeline
+    - spine-unity
+    - spine-unity-examples
+    - Tests
+    - UltimateEditorEnhancer
+    - Utilities
+    - Vibration
+    showAdvancedSettings: 0
+  addMgrToSceneAutomatically: 0
+  autoUpdateReferences: 1
+  addAllPrefabsToManager: 1
+  collectDependenciesDepth: 4
+  collectDependenciesTimeout: 10
+  updateReferencesWhenSceneChanges: 1
+  updateReferencesWhenSceneIsSaved: 1
+  updateReferencesWhenSceneIsOpened: 1
+  referenceFolders: []
+  logDebugInfo: 0
+  logWarnings: 1
+  logErrors: 1

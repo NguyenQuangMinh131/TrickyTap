@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6339c0837186e44e95259a7a9881102, type: 3}
+  m_Name: TapGalleryRegistry
+  m_EditorClassIdentifier: 
+  entries:
+  - key: unlock_blanket_shape
+    level: {fileID: 11400000, guid: 004b183770662e74c80a2ed3c38f7ee0, type: 2}
+  - key: unlock_outfit_top_bottom
+    level: {fileID: 11400000, guid: 004d5fe7734fa8e4e86627611673bcc6, type: 2}
+  - key: level_001_alarm
+    level: {fileID: 11400000, guid: a7846ee6590655043897827642ad0394, type: 2}
+  - key: Level_002_hamberger
+    level: {fileID: 11400000, guid: abbdd9a2c234bf54da04a3465f5aed9e, type: 2}
+  - key: Level_002_meat
+    level: {fileID: 11400000, guid: 79b2835fac4954848b509dac50d04db1, type: 2}
+  - key: Level_002_milk
+    level: {fileID: 11400000, guid: 9c193afa4d491324c92c129ebde1f24d, type: 2}
+  - key: Level_002_tomato
+    level: {fileID: 11400000, guid: 8fa5474d0c169b64397c785b40dd06cb, type: 2}
+  - key: Level_005_phone
+    level: {fileID: 11400000, guid: 6acac642e7a73f344b5702292dae0890, type: 2}
+  - key: Level_005_door
+    level: {fileID: 11400000, guid: 57293bc68df3cd84aa49587120ef5b30, type: 2}
+  - key: Level_005_clock
+    level: {fileID: 11400000, guid: 79fc28506a6d97141beefcd62562a016, type: 2}
+  - key: Level_006_orange
+    level: {fileID: 11400000, guid: 25758f4a0ef59c94c9a8e800348de281, type: 2}
+  - key: Level_006_door
+    level: {fileID: 11400000, guid: c84b1a1f1d6362b43b43b4d9615c3172, type: 2}
+  - key: Level_006_cup
+    level: {fileID: 11400000, guid: e0055b121750da44fbead08f675110cf, type: 2}
+  - key: Level_006_fish
+    level: {fileID: 11400000, guid: 6e1db27f23e6fe1408a70b7fd0b6cc4b, type: 2}
+  - key: Level_006_scis
+    level: {fileID: 11400000, guid: 514eff9329a812042ad0b6eeaf9d1640, type: 2}
+  - key: Level_006_seaweed
+    level: {fileID: 11400000, guid: eb231a7f3b5fcbf408ddea70e665867b, type: 2}
+  - key: Level_004_cabin
+    level: {fileID: 11400000, guid: 9cc63b8934fd3734195e6e06a67218a5, type: 2}
+  - key: Level_004_desk
+    level: {fileID: 11400000, guid: 633d793a00e02444ab5f4843257b69ff, type: 2}
+  - key: Level_004_figure
+    level: {fileID: 11400000, guid: e47068be22f365946aae67da1d6a8f17, type: 2}
+  - key: Level_004_bed
+    level: {fileID: 11400000, guid: 9486f9592957030459fdac0c1bae9493, type: 2}
+  - key: Level_004_case
+    level: {fileID: 11400000, guid: 411a3669b38395146a236e2a913600e1, type: 2}
+  - key: Level_004_keyboard
+    level: {fileID: 11400000, guid: c265c667f0c353e439ed956712f2c359, type: 2}
+  - key: Level_004_screen
+    level: {fileID: 11400000, guid: 006d56f28e3bf6e4193cf4070cbeb3fa, type: 2}
+  - key: Level_004_chair
+    level: {fileID: 11400000, guid: 923d186cc2065ac4e968d3d8faaaa617, type: 2}
+  - key: Level_008_food
+    level: {fileID: 11400000, guid: f8784c999b9986e4c824ee43c692eafe, type: 2}
+  - key: Level_008_fish
+    level: {fileID: 11400000, guid: 254b191fcaf151b4fadf165245418834, type: 2}
+  - key: Level_008_house
+    level: {fileID: 11400000, guid: a0c4540dea7a16740a3f8811c5c0e1ee, type: 2}
+  - key: Level_008_tree
+    level: {fileID: 11400000, guid: 7312b9f4f9d080f459c167e869e3c9a9, type: 2}
+  - key: Level_008_wool
+    level: {fileID: 11400000, guid: a169a4edc3dbc3a4a9ce682bffca1231, type: 2}
+  - key: Level_007_bat
+    level: {fileID: 11400000, guid: 2156dc23b75709746ad2a3d7a63ec611, type: 2}
+  - key: Level_007_boy
+    level: {fileID: 11400000, guid: 53c373c53d72ab14987165883d8b1ec1, type: 2}
+  - key: Level_007_wrench
+    level: {fileID: 11400000, guid: 98daa1b1178b0954b9002d430bbc0505, type: 2}

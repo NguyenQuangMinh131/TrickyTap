@@ -1,0 +1,315 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 747748c9d7a5aa14ab8b75bcac393cbc, type: 3}
+  m_Name: Level_002_bread
+  m_EditorClassIdentifier: 
+  rows: 8
+  cols: 15
+  cellSize: 1
+  background: {fileID: 21300000, guid: 9a9556d2553da384099918ac3275b39c, type: 3}
+  tileSprite: {fileID: 21300000, guid: 9c5303b1ccdfb8349a22789abca54130, type: 3}
+  arrowSprite: {fileID: 21300000, guid: 1c2095dc038c3e44a90517f4fbe879c9, type: 3}
+  tiles:
+  - r: 0
+    c: 4
+    dir: 0
+  - r: 0
+    c: 5
+    dir: 1
+  - r: 0
+    c: 6
+    dir: 2
+  - r: 0
+    c: 7
+    dir: 2
+  - r: 0
+    c: 8
+    dir: 2
+  - r: 0
+    c: 9
+    dir: 1
+  - r: 0
+    c: 10
+    dir: 2
+  - r: 1
+    c: 2
+    dir: 1
+  - r: 1
+    c: 3
+    dir: 2
+  - r: 1
+    c: 4
+    dir: 1
+  - r: 1
+    c: 5
+    dir: 2
+  - r: 1
+    c: 6
+    dir: 2
+  - r: 1
+    c: 7
+    dir: 2
+  - r: 1
+    c: 8
+    dir: 1
+  - r: 1
+    c: 9
+    dir: 2
+  - r: 1
+    c: 10
+    dir: 2
+  - r: 1
+    c: 11
+    dir: 2
+  - r: 1
+    c: 12
+    dir: 2
+  - r: 2
+    c: 1
+    dir: 2
+  - r: 2
+    c: 2
+    dir: 2
+  - r: 2
+    c: 3
+    dir: 2
+  - r: 2
+    c: 4
+    dir: 2
+  - r: 2
+    c: 5
+    dir: 2
+  - r: 2
+    c: 6
+    dir: 1
+  - r: 2
+    c: 7
+    dir: 2
+  - r: 2
+    c: 8
+    dir: 2
+  - r: 2
+    c: 9
+    dir: 1
+  - r: 2
+    c: 10
+    dir: 1
+  - r: 2
+    c: 11
+    dir: 2
+  - r: 2
+    c: 12
+    dir: 3
+  - r: 2
+    c: 13
+    dir: 1
+  - r: 3
+    c: 0
+    dir: 3
+  - r: 3
+    c: 1
+    dir: 0
+  - r: 3
+    c: 2
+    dir: 0
+  - r: 3
+    c: 3
+    dir: 1
+  - r: 3
+    c: 4
+    dir: 1
+  - r: 3
+    c: 5
+    dir: 1
+  - r: 3
+    c: 6
+    dir: 3
+  - r: 3
+    c: 7
+    dir: 2
+  - r: 3
+    c: 8
+    dir: 1
+  - r: 3
+    c: 9
+    dir: 3
+  - r: 3
+    c: 10
+    dir: 2
+  - r: 3
+    c: 11
+    dir: 1
+  - r: 3
+    c: 12
+    dir: 1
+  - r: 3
+    c: 13
+    dir: 3
+  - r: 3
+    c: 14
+    dir: 3
+  - r: 4
+    c: 0
+    dir: 0
+  - r: 4
+    c: 1
+    dir: 0
+  - r: 4
+    c: 2
+    dir: 0
+  - r: 4
+    c: 3
+    dir: 3
+  - r: 4
+    c: 4
+    dir: 3
+  - r: 4
+    c: 5
+    dir: 0
+  - r: 4
+    c: 6
+    dir: 0
+  - r: 4
+    c: 7
+    dir: 0
+  - r: 4
+    c: 8
+    dir: 3
+  - r: 4
+    c: 9
+    dir: 0
+  - r: 4
+    c: 10
+    dir: 3
+  - r: 4
+    c: 11
+    dir: 1
+  - r: 4
+    c: 12
+    dir: 1
+  - r: 4
+    c: 13
+    dir: 1
+  - r: 4
+    c: 14
+    dir: 1
+  - r: 5
+    c: 0
+    dir: 0
+  - r: 5
+    c: 1
+    dir: 0
+  - r: 5
+    c: 2
+    dir: 3
+  - r: 5
+    c: 3
+    dir: 3
+  - r: 5
+    c: 4
+    dir: 0
+  - r: 5
+    c: 5
+    dir: 3
+  - r: 5
+    c: 6
+    dir: 0
+  - r: 5
+    c: 7
+    dir: 3
+  - r: 5
+    c: 8
+    dir: 0
+  - r: 5
+    c: 9
+    dir: 3
+  - r: 5
+    c: 10
+    dir: 0
+  - r: 5
+    c: 11
+    dir: 3
+  - r: 5
+    c: 12
+    dir: 3
+  - r: 5
+    c: 13
+    dir: 1
+  - r: 5
+    c: 14
+    dir: 1
+  - r: 6
+    c: 1
+    dir: 0
+  - r: 6
+    c: 2
+    dir: 3
+  - r: 6
+    c: 3
+    dir: 3
+  - r: 6
+    c: 4
+    dir: 3
+  - r: 6
+    c: 5
+    dir: 0
+  - r: 6
+    c: 6
+    dir: 0
+  - r: 6
+    c: 7
+    dir: 0
+  - r: 6
+    c: 8
+    dir: 0
+  - r: 6
+    c: 9
+    dir: 0
+  - r: 6
+    c: 10
+    dir: 3
+  - r: 6
+    c: 11
+    dir: 0
+  - r: 6
+    c: 12
+    dir: 3
+  - r: 6
+    c: 13
+    dir: 1
+  - r: 7
+    c: 3
+    dir: 3
+  - r: 7
+    c: 4
+    dir: 3
+  - r: 7
+    c: 5
+    dir: 0
+  - r: 7
+    c: 6
+    dir: 3
+  - r: 7
+    c: 7
+    dir: 0
+  - r: 7
+    c: 8
+    dir: 3
+  - r: 7
+    c: 9
+    dir: 0
+  - r: 7
+    c: 10
+    dir: 3
+  - r: 7
+    c: 11
+    dir: 3

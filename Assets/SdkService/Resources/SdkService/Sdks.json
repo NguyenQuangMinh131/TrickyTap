@@ -1,0 +1,72 @@
+{
+	"Sdks": [
+		{
+			"ID": 1,
+			"Name": "[Tracking] Adjust",
+			"AssetPath": "Adjust",
+			"DependencyDirectories": [],
+			"DependencyFiles": []
+		},
+		{
+			"ID": 2,
+			"Name": "[Tracking] Firebase",
+			"AssetPath": "Firebase",
+			"DependencyDirectories": [
+				"Editor Default Resources",
+				"Plugins/iOS/Firebase",
+				"Plugins/tvOS/Firebase"
+			],
+			"DependencyFiles": []
+		},
+		{
+			"ID": 3,
+			"Name": "[Tracking] AppsFlyer",
+			"AssetPath": "AppflyersSDK",
+			"DependencyDirectories": [],
+			"DependencyFiles": []
+		},
+		{
+			"ID": 4,
+			"Name": "[Mediation] Applovin MAX",
+			"AssetPath": "MaxSdk",
+			"DependencyDirectories": [],
+			"DependencyFiles": []
+		},
+		{
+			"ID": 5,
+			"Name": "[Mediation] IronSource",
+			"AssetPath": "IronSource",
+			"DependencyDirectories": [
+				"IronSourceAdQuality"
+			],
+			"DependencyFiles": []
+		},
+		{
+			"ID": 6,
+			"Name": "[Authentication] Facebook",
+			"AssetPath": "FacebookSDK",
+			"DependencyDirectories": [],
+			"DependencyFiles": [
+				"Editor/DisableBitcode.cs",
+				"StreamingAssets/meta-logo.png",
+				"StreamingAssets/meta.mp4"
+			]
+		},
+		{
+			"ID": 7,
+			"Name": "[Authentication] Google",
+			"AssetPath": "GoogleSignIn",
+			"DependencyDirectories": [
+				"Plugins/iOS/GoogleSignIn"
+			],
+			"DependencyFiles": []
+		},
+		{
+			"ID": 8,
+			"Name": "[Authentication] Apple Center",
+			"AssetPath": "AppleCenter",
+			"DependencyDirectories": [],
+			"DependencyFiles": []
+		}
+	]
+}

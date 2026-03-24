@@ -1,0 +1,442 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a9bf14d2a0eb54281b204829f9f331, type: 3}
+  m_Name: PrankLevel 8
+  m_EditorClassIdentifier: 
+  levelTitle: 
+  levelObjective: Decorate the room for the cat.
+  finishDelay: 1
+  environmentPrefab: {fileID: 8122717754748064723, guid: 2b2e13f4e9ec9a044ad30c5c627617bd, type: 3}
+  characterPrefab: {fileID: 1656631531318605901, guid: 36f0abcebdc76c344ad8827991956c57, type: 3}
+  characterSpawn: {x: 12.03, y: -17.27, z: 0}
+  camMinOrtho: 3
+  camMaxOrtho: 20
+  camPadding: 0.5
+  backgroundBindingId: background
+  steps:
+  - bindingId: up-drawer
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: up-drawer
+      slotName: up-drawer
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: up-drawer-2
+      slotName: up-drawer-2
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: 'Tap on drawer 1 of the wardrobe '
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: up-drawer-2
+    useTapGallery: 1
+    galleryKey: Level_008_food
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: up-drawer-2
+      slotName: up-drawer-2
+      op: 0
+      sprite: {fileID: 21300000, guid: d94362a0051527848859ecc6271a2f3b, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: bowl
+      slotName: bowl
+      op: 0
+      sprite: {fileID: 21300000, guid: 458a5da194b588f4586a52966853e471, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Take out the food pack
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: down-drawer
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: down-drawer-2
+      slotName: down-drawer-2
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: down-drawer
+      slotName: down-drawer
+      op: 4
+      sprite: {fileID: 0}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on drawer 2 of the wardrobe
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: down-drawer-2
+    useTapGallery: 1
+    galleryKey: Level_008_wool
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: down-drawer-2
+      slotName: down-drawer-2
+      op: 0
+      sprite: {fileID: 21300000, guid: d0c92c525a3c3514c93cc2039277f82a, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: wool
+      slotName: wool
+      op: 4
+      sprite: {fileID: 21300000, guid: d0c92c525a3c3514c93cc2039277f82a, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 0
+    hintText: Take out the roll of wool
+    showHintOnce: 0
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 0
+  - bindingId: desk
+    useTapGallery: 1
+    galleryKey: Level_008_fish
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: desk
+      slotName: desk
+      op: 0
+      sprite: {fileID: 21300000, guid: d95166e8cb4a2fa46894d87c0bffd3a6, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: fish
+      slotName: fish
+      op: 4
+      sprite: {fileID: 21300000, guid: d95166e8cb4a2fa46894d87c0bffd3a6, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the fish tank
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: phone
+    useTapGallery: 1
+    galleryKey: Level_008_house
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: phone
+      slotName: phone
+      op: 0
+      sprite: {fileID: 21300000, guid: 12402c94abc255746ab2b8f0f9a3819a, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: house
+      slotName: house
+      op: 4
+      sprite: {fileID: 21300000, guid: 12402c94abc255746ab2b8f0f9a3819a, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the phone
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: toolbox
+    useTapGallery: 1
+    galleryKey: Level_008_tree
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: toolbox
+      slotName: toolbox
+      op: 4
+      sprite: {fileID: 21300000, guid: e5bb2eaa0ffe33f4e9f54d94a5a9d6c3, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 0
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: tree
+      slotName: tree
+      op: 4
+      sprite: {fileID: 21300000, guid: e5bb2eaa0ffe33f4e9f54d94a5a9d6c3, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the tool box in the corner of the room
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  - bindingId: tree
+    useTapGallery: 0
+    galleryKey: 
+    characterAnimTrigger: 
+    sfxOnComplete: {fileID: 0}
+    sfxVolume: 0
+    visualOps:
+    - targetBindingId: cat
+      slotName: cat
+      op: 4
+      sprite: {fileID: 21300000, guid: 12402c94abc255746ab2b8f0f9a3819a, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    - targetBindingId: char_body
+      slotName: body
+      op: 0
+      sprite: {fileID: 21300000, guid: 9a34b50a02def4c42b8e994b65210914, type: 3}
+      color: {r: 0, g: 0, b: 0, a: 0}
+      flipX: 0
+      flipY: 0
+      enableCollider: 0
+      sortingLayer: 
+      sortingOrder: 0
+      setActive: 1
+      use: 1
+      delay: 0
+      childOpType: 0
+    moveOps: []
+    oneShot: 0
+    dependsOn: 0100000003000000040000000500000006000000
+    dialogBefore: 
+    dialogAfter: 
+    dialogSpeakerBindingId: 
+    dialogWorldOffset: {x: 0, y: 0, z: 0}
+    voice: {fileID: 0}
+    showDialogBefore: 0
+    showDialogAfter: 1
+    enablePaidHint: 1
+    hintText: Tap on the cat
+    showHintOnce: 1
+    hintItemIdOverride: 
+    hintItemCostOverride: 0
+    hintGoldCostOverride: 50
+  finishAnimTrigger: ExitRoom
+  bgm: {fileID: 8300000, guid: 6eefba80eacd2be45b1e0b8b779508c0, type: 3}
+  preferItemOverGold: 1
+  defaultHintItemId: hint_ticket
+  defaultHintItemCost: 1
+  defaultHintGoldCost: 50
+  introDialog: 
+  outroDialog: 
+  defaultSpeakerBindingId: 
